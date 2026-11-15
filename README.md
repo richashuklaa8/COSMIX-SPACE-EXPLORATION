@@ -1,3 +1,4 @@
+![COSMIX Banner](cosmix-banner.png)
 # 🚀 COSMIX — Beyond the Known Universe
 
 **Explore. Discover. Survive. Build.**
