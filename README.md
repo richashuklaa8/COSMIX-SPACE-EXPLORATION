@@ -1,4 +1,4 @@
-![COSMIX Banner](cosmix-banner.png)
+![COSMIX Banner](<Cosmix_ Beyond the Stars.png>)
 # 🚀 COSMIX — Beyond the Known Universe
 
 **Explore. Discover. Survive. Build.**
@@ -80,13 +80,13 @@ Each challenge combines gameplay with scientific concepts and learning summaries
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/richashuklaa8/COSMIX-SPACE-EXPLORATION.git
 ```
 
 2. Navigate into the project directory:
 
 ```bash
-cd COSMIX
+cd COSMIX-SPACE-EXPLORATION
 ```
 
 3. Install dependencies:
